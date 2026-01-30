@@ -1,0 +1,122 @@
+:root {
+    --bg: #070A12;
+    --panel: rgba(16, 20, 34, .62);
+    --panel-border: rgba(255, 255, 255, .10);
+    --text: rgba(245, 248, 255, .92);
+    --muted: rgba(245, 248, 255, .62);
+
+    --map-bg: radial-gradient(1200px 700px at 30% 30%, rgba(0, 255, 210, .10), transparent 55%),
+        radial-gradient(1000px 600px at 70% 60%, rgba(90, 120, 255, .10), transparent 55%),
+        rgba(0, 0, 0, .15);
+
+    --accent: rgba(0, 255, 210, .95);
+    --accent2: rgba(90, 120, 255, .95);
+    --danger: rgba(255, 80, 120, .95);
+    --ok: rgba(120, 255, 170, .95);
+
+    --node-clear: rgba(255, 255, 255, .16);
+    --node-infected: rgba(0, 255, 210, .95);
+    --node-spoken: rgba(120, 255, 170, .98);
+    --node-immune: rgba(90, 120, 255, .95);
+
+    --edge: rgba(255, 255, 255, .18);
+
+    --glow: 0 0 18px rgba(0, 255, 210, .28);
+}
+
+/* meters */
+#hudCringeFill {
+    background: linear-gradient(90deg, rgba(255, 255, 255, .2), var(--danger));
+}
+
+#hudTargetFill {
+    background: linear-gradient(90deg, rgba(255, 255, 255, .2), var(--accent));
+}
+
+/* edges */
+.edge {
+    stroke: var(--edge)
+}
+
+/* nodes */
+.node .node-circle {
+    fill: rgba(255, 255, 255, .04);
+    stroke: var(--node-clear);
+    stroke-width: 1.2;
+}
+
+.node.is-infected .node-circle {
+    stroke: var(--node-infected);
+    box-shadow: var(--glow);
+    filter: drop-shadow(0 0 10px rgba(0, 255, 210, .35));
+}
+
+.node.is-spoken .node-circle {
+    stroke: var(--node-spoken);
+    filter: drop-shadow(0 0 14px rgba(120, 255, 170, .40));
+}
+
+.node.is-immune .node-circle {
+    stroke: var(--node-immune);
+    filter: drop-shadow(0 0 10px rgba(90, 120, 255, .35));
+}
+
+/* role emphasis */
+.node.role-target .node-circle {
+    stroke-width: 2.2
+}
+
+.node.role-hub .node-circle {
+    r: 22
+}
+
+.node.role-mine .node-circle {
+    stroke-dasharray: 5 4
+}
+
+/* click feedback */
+.node.pulse .node-circle {
+    animation: pulse 260ms ease-out 1;
+}
+
+@keyframes pulse {
+    from {
+        transform: scale(1.0)
+    }
+
+    to {
+        transform: scale(1.12)
+    }
+}
+
+/* ripple */
+.ripple {
+    fill: none;
+    stroke: var(--accent);
+    stroke-width: 2;
+    opacity: .65;
+}
+
+.ripple.spoken {
+    stroke: var(--node-spoken)
+}
+
+.ripple.immune {
+    stroke: var(--node-immune)
+}
+
+/* particles */
+.particle {
+    fill: var(--accent);
+    opacity: .95;
+    filter: drop-shadow(0 0 6px rgba(0, 255, 210, .35));
+}
+
+/* toast emphasis */
+.toast.ok {
+    border-color: rgba(120, 255, 170, .45)
+}
+
+.toast.bad {
+    border-color: rgba(255, 80, 120, .45)
+}

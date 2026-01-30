@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Meme Relay</title>
+
+  <!-- Theme split: base + current theme -->
+  <link rel="stylesheet" href="./themes/base.css" />
+  <link rel="stylesheet" href="./themes/social-graph.css" />
+</head>
+<body>
+  <div id="app" class="app">
+
+    <!-- HUD -->
+    <header class="hud panel">
+      <div class="hud-left">
+        <div class="hud-title">
+          <span class="brand">Meme Relay</span>
+          <span id="hudWord" class="word"></span>
+        </div>
+        <div class="hud-sub">
+          <span id="hudLevel" class="chip">L1</span>
+          <span id="hudTurn" class="chip">Turn 0/12</span>
+        </div>
+      </div>
+
+      <div class="hud-right">
+        <div class="meter">
+          <div class="meter-label">寒さ</div>
+          <div class="meter-bar"><div id="hudCringeFill" class="meter-fill"></div></div>
+          <div id="hudCringeText" class="meter-text">0/100</div>
+        </div>
+        <div class="meter">
+          <div class="meter-label">ターゲット発話(推定)</div>
+          <div class="meter-bar"><div id="hudTargetFill" class="meter-fill"></div></div>
+          <div id="hudTargetText" class="meter-text">0%</div>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main -->
+    <main class="main">
+      <section class="map panel">
+        <div class="map-top">
+          <div class="section-title">Network</div>
+          <div class="level-tabs" id="levelTabs">
+            <button class="tab is-active" data-level="L1">L1</button>
+            <button class="tab" data-level="L2">L2</button>
+            <button class="tab" data-level="L3">L3</button>
+          </div>
+        </div>
+        <div class="map-canvas">
+          <svg id="mapSvg" class="svg" viewBox="0 0 1000 700" aria-label="network map"></svg>
+        </div>
+        <div class="hint">カードを選んで人物ノードをクリック</div>
+      </section>
+
+      <aside class="log panel">
+        <div class="section-title">Timeline</div>
+        <div id="logList" class="log-list"></div>
+      </aside>
+    </main>
+
+    <!-- Cards -->
+    <footer class="cards panel">
+      <div class="section-title">Cards</div>
+      <div id="cardRow" class="card-row"></div>
+    </footer>
+
+  </div>
+
+  <!-- Modal -->
+  <div id="overlay" class="overlay is-hidden">
+    <div class="modal panel">
+      <div id="modalTitle" class="modal-title">WIN</div>
+      <div id="modalBody" class="modal-body"></div>
+      <div class="modal-actions">
+        <button id="btnRestart" class="btn">リスタート</button>
+        <button id="btnNext" class="btn btn-accent">次へ</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast -->
+  <div id="toast" class="toast is-hidden"></div>
+
+  <script type="module" src="./js/main.js"></script>
+</body>
+</html>

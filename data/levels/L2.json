@@ -1,0 +1,254 @@
+{
+    "id": "L2",
+    "name": "中規模：二つのコミュニティ",
+    "overrides": {
+        "rngSeed": 202
+    },
+    "nodes": [
+        {
+            "id": "h1",
+            "label": "ハブA",
+            "roleTag": "hub",
+            "infectChance": 0.34,
+            "speakBase": 0.14,
+            "spreadPower": 0.42,
+            "resist": 0.16,
+            "pos": {
+                "x": 0.20,
+                "y": 0.35
+            }
+        },
+        {
+            "id": "h2",
+            "label": "ハブB",
+            "roleTag": "hub",
+            "infectChance": 0.33,
+            "speakBase": 0.13,
+            "spreadPower": 0.40,
+            "resist": 0.18,
+            "pos": {
+                "x": 0.78,
+                "y": 0.38
+            }
+        },
+        {
+            "id": "x1",
+            "label": "慎重派A",
+            "roleTag": "cautious",
+            "infectChance": 0.18,
+            "speakBase": 0.07,
+            "spreadPower": 0.12,
+            "resist": 0.52,
+            "pos": {
+                "x": 0.08,
+                "y": 0.52
+            }
+        },
+        {
+            "id": "x2",
+            "label": "慎重派B",
+            "roleTag": "cautious",
+            "infectChance": 0.20,
+            "speakBase": 0.08,
+            "spreadPower": 0.15,
+            "resist": 0.48,
+            "pos": {
+                "x": 0.92,
+                "y": 0.55
+            }
+        },
+        {
+            "id": "s1",
+            "label": "社交A",
+            "roleTag": "social",
+            "infectChance": 0.28,
+            "speakBase": 0.12,
+            "spreadPower": 0.22,
+            "resist": 0.25,
+            "pos": {
+                "x": 0.28,
+                "y": 0.55
+            }
+        },
+        {
+            "id": "s2",
+            "label": "社交B",
+            "roleTag": "social",
+            "infectChance": 0.27,
+            "speakBase": 0.11,
+            "spreadPower": 0.21,
+            "resist": 0.27,
+            "pos": {
+                "x": 0.70,
+                "y": 0.57
+            }
+        },
+        {
+            "id": "l1",
+            "label": "大声A",
+            "roleTag": "loud",
+            "infectChance": 0.30,
+            "speakBase": 0.14,
+            "spreadPower": 0.28,
+            "resist": 0.20,
+            "pos": {
+                "x": 0.22,
+                "y": 0.20
+            }
+        },
+        {
+            "id": "l2",
+            "label": "大声B",
+            "roleTag": "loud",
+            "infectChance": 0.29,
+            "speakBase": 0.13,
+            "spreadPower": 0.27,
+            "resist": 0.22,
+            "pos": {
+                "x": 0.78,
+                "y": 0.20
+            }
+        },
+        {
+            "id": "m2",
+            "label": "地雷B",
+            "roleTag": "mine",
+            "infectChance": 0.23,
+            "speakBase": 0.07,
+            "spreadPower": 0.10,
+            "resist": 0.58,
+            "pos": {
+                "x": 0.86,
+                "y": 0.68
+            }
+        },
+        {
+            "id": "c1",
+            "label": "収集家",
+            "roleTag": "collector",
+            "infectChance": 0.31,
+            "speakBase": 0.12,
+            "spreadPower": 0.18,
+            "resist": 0.20,
+            "pos": {
+                "x": 0.38,
+                "y": 0.34
+            }
+        },
+        {
+            "id": "p1",
+            "label": "橋",
+            "roleTag": "bridge",
+            "infectChance": 0.26,
+            "speakBase": 0.10,
+            "spreadPower": 0.20,
+            "resist": 0.28,
+            "pos": {
+                "x": 0.50,
+                "y": 0.45
+            }
+        },
+        {
+            "id": "p2",
+            "label": "橋の友達",
+            "roleTag": "bridge",
+            "infectChance": 0.25,
+            "speakBase": 0.10,
+            "spreadPower": 0.18,
+            "resist": 0.30,
+            "pos": {
+                "x": 0.60,
+                "y": 0.44
+            }
+        },
+        {
+            "id": "n3",
+            "label": "一般3",
+            "roleTag": "norm",
+            "infectChance": 0.23,
+            "speakBase": 0.09,
+            "spreadPower": 0.15,
+            "resist": 0.32,
+            "pos": {
+                "x": 0.62,
+                "y": 0.28
+            }
+        },
+        {
+            "id": "t",
+            "label": "ターゲット",
+            "roleTag": "target",
+            "infectChance": 0.12,
+            "speakBase": 0.05,
+            "spreadPower": 0.0,
+            "resist": 0.62,
+            "pos": {
+                "x": 0.96,
+                "y": 0.40
+            }
+        }
+    ],
+    "edges": [
+        {
+            "a": "h1",
+            "b": "s1",
+            "weight": 0.78
+        },
+        {
+            "a": "h1",
+            "b": "l1",
+            "weight": 0.74
+        },
+        {
+            "a": "h1",
+            "b": "c1",
+            "weight": 0.70
+        },
+        {
+            "a": "c1",
+            "b": "p1",
+            "weight": 0.62
+        },
+        {
+            "a": "p1",
+            "b": "p2",
+            "weight": 0.65
+        },
+        {
+            "a": "p2",
+            "b": "h2",
+            "weight": 0.70
+        },
+        {
+            "a": "h2",
+            "b": "s2",
+            "weight": 0.76
+        },
+        {
+            "a": "h2",
+            "b": "l2",
+            "weight": 0.72
+        },
+        {
+            "a": "h2",
+            "b": "n3",
+            "weight": 0.58
+        },
+        {
+            "a": "s2",
+            "b": "t",
+            "weight": 0.40
+        },
+        {
+            "a": "n3",
+            "b": "t",
+            "weight": 0.42
+        },
+        {
+            "a": "m2",
+            "b": "t",
+            "weight": 0.68
+        }
+    ],
+    "targetId": "t"
+}

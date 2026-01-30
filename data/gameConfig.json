@@ -1,0 +1,14 @@
+{
+  "version": "0.1.0",
+  "word": "5000兆円欲しい",
+  "defaults": {
+    "maxTurns": 12,
+    "cringeLoseAt": 100,
+    "immunityDuration": 3,
+    "rngSeed": 12345
+  },
+  "ui": {
+    "showProbabilities": false,
+    "showTargetSpeakMeter": true
+  }
+}

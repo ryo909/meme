@@ -1,0 +1,77 @@
+[
+    {
+        "id": "dm_straight",
+        "name": "直球（DM）",
+        "desc": "感染を強引に通す。露骨さで寒さが増える。",
+        "effects": {
+            "infectAdd": 0.35,
+            "heatAdd": 10,
+            "speakAddIfInfected": 0.0,
+            "spreadBuff": 0.0,
+            "spreadBuffTurns": 0,
+            "cringeOnUse": 2,
+            "cringeOnMiss": 2,
+            "cringeMultiplier": 1.0
+        }
+    },
+    {
+        "id": "context_quote",
+        "name": "文脈付与（引用）",
+        "desc": "刺さりを作る。感染も発話も伸びるが寒さも増える。",
+        "effects": {
+            "infectAdd": 0.20,
+            "heatAdd": 25,
+            "speakAddIfInfected": 0.10,
+            "spreadBuff": 0.0,
+            "spreadBuffTurns": 0,
+            "cringeOnUse": 4,
+            "cringeOnMiss": 2,
+            "cringeMultiplier": 1.0
+        }
+    },
+    {
+        "id": "setup_banter",
+        "name": "場づくり（雑談）",
+        "desc": "感染済み相手に効く。言わせる力が強い。",
+        "effects": {
+            "infectAdd": 0.10,
+            "heatAdd": 5,
+            "speakAddIfInfected": 0.35,
+            "spreadBuff": 0.0,
+            "spreadBuffTurns": 0,
+            "cringeOnUse": 1,
+            "cringeOnMiss": 1,
+            "cringeMultiplier": 1.0
+        }
+    },
+    {
+        "id": "hub_boost",
+        "name": "ハブ投入（拡散ブースト）",
+        "desc": "拡散役に刺す。成功すると数ターン拡散が強化。",
+        "effects": {
+            "infectAdd": 0.15,
+            "heatAdd": 10,
+            "speakAddIfInfected": 0.05,
+            "spreadBuff": 0.25,
+            "spreadBuffTurns": 2,
+            "cringeOnUse": 2,
+            "cringeOnMiss": 4,
+            "cringeMultiplier": 1.0
+        }
+    },
+    {
+        "id": "stealth_masked",
+        "name": "ステルス（伏字版）",
+        "desc": "寒さを抑える。感染はそこそこ、言わせるのは弱い。",
+        "effects": {
+            "infectAdd": 0.15,
+            "heatAdd": 5,
+            "speakAddIfInfected": 0.0,
+            "spreadBuff": 0.0,
+            "spreadBuffTurns": 0,
+            "cringeOnUse": 1,
+            "cringeOnMiss": 1,
+            "cringeMultiplier": 0.5
+        }
+    }
+]

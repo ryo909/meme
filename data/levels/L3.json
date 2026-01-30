@@ -1,0 +1,215 @@
+{
+    "id": "L3",
+    "name": "大規模：硬いターゲット",
+    "overrides": {
+        "rngSeed": 303
+    },
+    "nodes": [
+        {
+            "id": "h1",
+            "label": "巨大ハブ",
+            "roleTag": "hub",
+            "infectChance": 0.34,
+            "speakBase": 0.14,
+            "spreadPower": 0.44,
+            "resist": 0.16,
+            "pos": {
+                "x": 0.25,
+                "y": 0.35
+            }
+        },
+        {
+            "id": "b1",
+            "label": "橋1",
+            "roleTag": "bridge",
+            "infectChance": 0.26,
+            "speakBase": 0.10,
+            "spreadPower": 0.20,
+            "resist": 0.28,
+            "pos": {
+                "x": 0.45,
+                "y": 0.42
+            }
+        },
+        {
+            "id": "b2",
+            "label": "橋2",
+            "roleTag": "bridge",
+            "infectChance": 0.25,
+            "speakBase": 0.10,
+            "spreadPower": 0.18,
+            "resist": 0.30,
+            "pos": {
+                "x": 0.60,
+                "y": 0.42
+            }
+        },
+        {
+            "id": "h2",
+            "label": "副ハブ",
+            "roleTag": "hub",
+            "infectChance": 0.32,
+            "speakBase": 0.13,
+            "spreadPower": 0.40,
+            "resist": 0.18,
+            "pos": {
+                "x": 0.78,
+                "y": 0.38
+            }
+        },
+        {
+            "id": "m1",
+            "label": "地雷",
+            "roleTag": "mine",
+            "infectChance": 0.22,
+            "speakBase": 0.07,
+            "spreadPower": 0.10,
+            "resist": 0.62,
+            "pos": {
+                "x": 0.86,
+                "y": 0.58
+            }
+        },
+        {
+            "id": "t",
+            "label": "ターゲット(硬)",
+            "roleTag": "target",
+            "infectChance": 0.10,
+            "speakBase": 0.04,
+            "spreadPower": 0.0,
+            "resist": 0.70,
+            "pos": {
+                "x": 0.96,
+                "y": 0.42
+            }
+        },
+        {
+            "id": "n1",
+            "label": "一般1",
+            "roleTag": "norm",
+            "infectChance": 0.24,
+            "speakBase": 0.10,
+            "spreadPower": 0.16,
+            "resist": 0.30,
+            "pos": {
+                "x": 0.18,
+                "y": 0.55
+            }
+        },
+        {
+            "id": "n2",
+            "label": "一般2",
+            "roleTag": "norm",
+            "infectChance": 0.24,
+            "speakBase": 0.10,
+            "spreadPower": 0.16,
+            "resist": 0.30,
+            "pos": {
+                "x": 0.28,
+                "y": 0.62
+            }
+        },
+        {
+            "id": "n3",
+            "label": "一般3",
+            "roleTag": "norm",
+            "infectChance": 0.23,
+            "speakBase": 0.09,
+            "spreadPower": 0.15,
+            "resist": 0.32,
+            "pos": {
+                "x": 0.32,
+                "y": 0.18
+            }
+        },
+        {
+            "id": "n4",
+            "label": "一般4",
+            "roleTag": "norm",
+            "infectChance": 0.23,
+            "speakBase": 0.09,
+            "spreadPower": 0.15,
+            "resist": 0.32,
+            "pos": {
+                "x": 0.70,
+                "y": 0.18
+            }
+        },
+        {
+            "id": "n5",
+            "label": "一般5",
+            "roleTag": "norm",
+            "infectChance": 0.24,
+            "speakBase": 0.10,
+            "spreadPower": 0.16,
+            "resist": 0.30,
+            "pos": {
+                "x": 0.72,
+                "y": 0.62
+            }
+        }
+    ],
+    "edges": [
+        {
+            "a": "h1",
+            "b": "n1",
+            "weight": 0.60
+        },
+        {
+            "a": "h1",
+            "b": "n2",
+            "weight": 0.55
+        },
+        {
+            "a": "h1",
+            "b": "n3",
+            "weight": 0.55
+        },
+        {
+            "a": "h1",
+            "b": "b1",
+            "weight": 0.62
+        },
+        {
+            "a": "b1",
+            "b": "b2",
+            "weight": 0.66
+        },
+        {
+            "a": "b2",
+            "b": "h2",
+            "weight": 0.70
+        },
+        {
+            "a": "h2",
+            "b": "n4",
+            "weight": 0.58
+        },
+        {
+            "a": "h2",
+            "b": "n5",
+            "weight": 0.58
+        },
+        {
+            "a": "m1",
+            "b": "t",
+            "weight": 0.70
+        },
+        {
+            "a": "h2",
+            "b": "t",
+            "weight": 0.28
+        },
+        {
+            "a": "n5",
+            "b": "t",
+            "weight": 0.36
+        },
+        {
+            "a": "b2",
+            "b": "m1",
+            "weight": 0.62
+        }
+    ],
+    "targetId": "t"
+}

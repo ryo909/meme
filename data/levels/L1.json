@@ -1,0 +1,192 @@
+{
+    "id": "L1",
+    "name": "小規模：身内ループ",
+    "overrides": {
+        "rngSeed": 101
+    },
+    "nodes": [
+        {
+            "id": "a",
+            "label": "ムードメーカー",
+            "roleTag": "hub",
+            "infectChance": 0.35,
+            "speakBase": 0.15,
+            "spreadPower": 0.45,
+            "resist": 0.15,
+            "pos": {
+                "x": 0.35,
+                "y": 0.35
+            }
+        },
+        {
+            "id": "b",
+            "label": "よく笑う人",
+            "roleTag": "loud",
+            "infectChance": 0.30,
+            "speakBase": 0.14,
+            "spreadPower": 0.25,
+            "resist": 0.20,
+            "pos": {
+                "x": 0.25,
+                "y": 0.55
+            }
+        },
+        {
+            "id": "c",
+            "label": "慎重",
+            "roleTag": "cautious",
+            "infectChance": 0.20,
+            "speakBase": 0.08,
+            "spreadPower": 0.18,
+            "resist": 0.45,
+            "pos": {
+                "x": 0.45,
+                "y": 0.55
+            }
+        },
+        {
+            "id": "d",
+            "label": "寡黙",
+            "roleTag": "introvert",
+            "infectChance": 0.18,
+            "speakBase": 0.06,
+            "spreadPower": 0.10,
+            "resist": 0.40,
+            "pos": {
+                "x": 0.18,
+                "y": 0.30
+            }
+        },
+        {
+            "id": "e",
+            "label": "雑談好き",
+            "roleTag": "social",
+            "infectChance": 0.28,
+            "speakBase": 0.12,
+            "spreadPower": 0.22,
+            "resist": 0.25,
+            "pos": {
+                "x": 0.55,
+                "y": 0.38
+            }
+        },
+        {
+            "id": "f",
+            "label": "冷静",
+            "roleTag": "calm",
+            "infectChance": 0.22,
+            "speakBase": 0.09,
+            "spreadPower": 0.15,
+            "resist": 0.30,
+            "pos": {
+                "x": 0.68,
+                "y": 0.52
+            }
+        },
+        {
+            "id": "g",
+            "label": "拡散しない",
+            "roleTag": "deadend",
+            "infectChance": 0.26,
+            "speakBase": 0.11,
+            "spreadPower": 0.05,
+            "resist": 0.22,
+            "pos": {
+                "x": 0.10,
+                "y": 0.62
+            }
+        },
+        {
+            "id": "h",
+            "label": "なんでも拾う",
+            "roleTag": "collector",
+            "infectChance": 0.32,
+            "speakBase": 0.13,
+            "spreadPower": 0.20,
+            "resist": 0.18,
+            "pos": {
+                "x": 0.50,
+                "y": 0.20
+            }
+        },
+        {
+            "id": "i",
+            "label": "地雷",
+            "roleTag": "mine",
+            "infectChance": 0.25,
+            "speakBase": 0.07,
+            "spreadPower": 0.12,
+            "resist": 0.55,
+            "pos": {
+                "x": 0.80,
+                "y": 0.28
+            }
+        },
+        {
+            "id": "t",
+            "label": "ターゲット",
+            "roleTag": "target",
+            "infectChance": 0.12,
+            "speakBase": 0.05,
+            "spreadPower": 0.0,
+            "resist": 0.60,
+            "pos": {
+                "x": 0.85,
+                "y": 0.55
+            }
+        }
+    ],
+    "edges": [
+        {
+            "a": "a",
+            "b": "b",
+            "weight": 0.85
+        },
+        {
+            "a": "a",
+            "b": "e",
+            "weight": 0.75
+        },
+        {
+            "a": "a",
+            "b": "h",
+            "weight": 0.70
+        },
+        {
+            "a": "b",
+            "b": "c",
+            "weight": 0.60
+        },
+        {
+            "a": "e",
+            "b": "f",
+            "weight": 0.55
+        },
+        {
+            "a": "h",
+            "b": "g",
+            "weight": 0.50
+        },
+        {
+            "a": "c",
+            "b": "d",
+            "weight": 0.45
+        },
+        {
+            "a": "f",
+            "b": "t",
+            "weight": 0.55
+        },
+        {
+            "a": "e",
+            "b": "t",
+            "weight": 0.40
+        },
+        {
+            "a": "i",
+            "b": "t",
+            "weight": 0.65
+        }
+    ],
+    "targetId": "t"
+}
